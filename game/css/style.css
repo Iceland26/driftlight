@@ -1,0 +1,32 @@
+/* DRIFTLIGHT page chrome: a black letterbox stage that centres the canvas
+   and scales it to the window while keeping the 1280x800 logical frame.
+   No game logic lives here — the game draws everything itself. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b0910;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  width: min(100vw, 160vh);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  background: #241d2e;
+  cursor: pointer;
+}
